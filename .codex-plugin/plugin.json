@@ -1,6 +1,6 @@
 {
   "name": "docx-editor",
-  "version": "2.42.0",
+  "version": "2.44.0",
   "description": "A live, page-by-page preview of the .docx files your agent edits.",
   "author": {
     "name": "Eigenpal",

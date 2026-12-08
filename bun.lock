@@ -5,9 +5,9 @@
     "": {
       "name": "docx-editor-mcp-app",
       "devDependencies": {
-        "@docx-editor.dev/core": "2.42.0",
-        "@docx-editor.dev/pro": "2.42.0",
-        "@docx-editor.dev/react": "2.42.0",
+        "@docx-editor.dev/core": "2.44.0",
+        "@docx-editor.dev/pro": "2.44.0",
+        "@docx-editor.dev/react": "2.44.0",
         "@modelcontextprotocol/ext-apps": "^1.7.5",
         "@modelcontextprotocol/sdk": "^1.30.0",
         "@openai/mcp-extensions": "^0.1.0",
@@ -69,13 +69,13 @@
 
     "@cfworker/json-schema": ["@cfworker/json-schema@4.1.1", "", {}, "sha512-gAmrUZSGtKc3AiBL71iNWxDsyUC5uMaKKGdvzYsBoTW/xi42JQHl7eKV2OYzCUqvc+D2RCcf7EXY2iCyFIk6og=="],
 
-    "@docx-editor.dev/core": ["@docx-editor.dev/core@2.42.0", "", { "dependencies": { "@docx-editor.dev/i18n": "^2.42.0", "bidi-js": "1.1.0", "emf-converter": "5.0.0", "fast-xml-parser": "^5.12.1", "fflate": "^0.8.2", "harfbuzzjs": "1.6.4", "prosemirror-commands": "^1.7.1", "prosemirror-keymap": "^1.2.3", "prosemirror-model": "^1.25.13", "prosemirror-state": "^1.4.4", "prosemirror-view": "^1.43.1", "utif2": "4.1.0" }, "peerDependencies": { "pdf-lib": "^1.17.1", "yjs": "^13.6.0" }, "optionalPeers": ["pdf-lib", "yjs"] }, "sha512-bjm2ngfj+dWc5IWctQ9UyqSq+YpLuiJeucT0c/Mpr5CJfOfVQfuBd8ppiKxGMROCQLZo4+McrFUpfN+zO19mPw=="],
+    "@docx-editor.dev/core": ["@docx-editor.dev/core@2.44.0", "", { "dependencies": { "@docx-editor.dev/i18n": "^2.44.0", "bidi-js": "1.1.0", "emf-converter": "5.0.4", "fast-xml-parser": "^5.12.1", "fflate": "^0.8.2", "harfbuzzjs": "1.6.4", "prosemirror-commands": "^1.7.1", "prosemirror-keymap": "^1.2.3", "prosemirror-model": "^1.25.13", "prosemirror-state": "^1.4.4", "prosemirror-view": "^1.44.0", "utif2": "4.1.0" }, "peerDependencies": { "pdf-lib": "^1.17.1", "yjs": "^13.6.0" }, "optionalPeers": ["pdf-lib", "yjs"] }, "sha512-30icqU6Yw8oxnhz8zuKi8q3p44BBbEYdAPW5DmljBfC5Fh9/xgvgNkOMzJBUnbNV1V47OLupSWTGVtuCLyi/TA=="],
 
-    "@docx-editor.dev/i18n": ["@docx-editor.dev/i18n@2.42.0", "", {}, "sha512-6GioEGCWAjH0FKSLkHTBsYA0g7Wz5AQw9mqOQJnBrnt8Rqjgs3+fuO29Z3tYM9XnqFemwMFe+v/l7669e6Q0vw=="],
+    "@docx-editor.dev/i18n": ["@docx-editor.dev/i18n@2.44.0", "", {}, "sha512-cs8ccIGr7W8XhyL1kgRdnFdr3UgjJltF8GwSRE6z2a4vvVQ6oqiyq5MLk3QxKKV/9WWGDLrfPtUGnRxpQtrOLQ=="],
 
-    "@docx-editor.dev/pro": ["@docx-editor.dev/pro@2.42.0", "", { "dependencies": { "emf-converter": "5.0.0", "y-protocols": "^1.0.7" }, "peerDependencies": { "@docx-editor.dev/core": "~2.42.0", "@docx-editor.dev/react": "~2.42.0", "@docx-editor.dev/vue": "~2.42.0", "@hocuspocus/provider": "^4.6.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0", "vue": "^3.3.0", "y-webrtc": "^10.3.0", "yjs": "^13.6.32" }, "optionalPeers": ["@docx-editor.dev/react", "@docx-editor.dev/vue", "@hocuspocus/provider", "react", "react-dom", "vue", "y-webrtc", "yjs"] }, "sha512-80WNZYXu8/FQN/WsRm8xcsSmfmqgmESOGWWmwkA9FcIH0vDDhU5h+oZZM5SgPwDUv+2yKH6z+vHS1lDLG+TE2A=="],
+    "@docx-editor.dev/pro": ["@docx-editor.dev/pro@2.44.0", "", { "dependencies": { "emf-converter": "5.0.4", "y-protocols": "^1.0.7" }, "peerDependencies": { "@docx-editor.dev/core": "~2.44.0", "@docx-editor.dev/react": "~2.44.0", "@docx-editor.dev/vue": "~2.44.0", "@hocuspocus/provider": "^4.6.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0", "vue": "^3.3.0", "y-webrtc": "^10.3.0", "yjs": "^13.6.32" }, "optionalPeers": ["@docx-editor.dev/react", "@docx-editor.dev/vue", "@hocuspocus/provider", "react", "react-dom", "vue", "y-webrtc", "yjs"] }, "sha512-hotAJIJ0bLRIqoCF/OR/1ozH9jQtXbbPzFH8F84YaIdPvqean4YlWornkTArVygfrnvifYlLFgvtyIYL1ayoRA=="],
 
-    "@docx-editor.dev/react": ["@docx-editor.dev/react@2.42.0", "", { "dependencies": { "@docx-editor.dev/i18n": "^2.42.0", "@radix-ui/react-select": "^2.3.3", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1" }, "peerDependencies": { "@docx-editor.dev/core": "~2.42.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["react", "react-dom"] }, "sha512-VqEXersu+Epg91I066ReCpa3kQSnXt+0EjfxvonJ4TjmvMQbzFuQLJRg+RNtCykweTJ8Cu3PYnfGDg6hVlX8Zg=="],
+    "@docx-editor.dev/react": ["@docx-editor.dev/react@2.44.0", "", { "dependencies": { "@docx-editor.dev/i18n": "^2.44.0", "@radix-ui/react-select": "^2.3.3", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1" }, "peerDependencies": { "@docx-editor.dev/core": "~2.44.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["react", "react-dom"] }, "sha512-zdGn7ZE14LvLowgccphO3oWlni8Er1AlefQI37DYDwcvDygt78KL3OabZgvYEA3nKV8jwg6zDqYXnrv8GMNSUQ=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.28.2", "", { "os": "aix", "cpu": "ppc64" }, "sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ=="],
 
@@ -389,7 +389,7 @@
 
     "electron-to-chromium": ["electron-to-chromium@1.5.411", "", {}, "sha512-gglkxzokjHfawpGxq75XdBV2/l3BAPzrsMs70qgaZdTW5rpV1tC4MdgJVP9fN126bODA4ZJQkn1wryEzJyQXIg=="],
 
-    "emf-converter": ["emf-converter@5.0.0", "", { "peerDependencies": { "@napi-rs/canvas": "^1.0.9" }, "optionalPeers": ["@napi-rs/canvas"], "bin": { "emf-converter": "dist/cli.mjs" } }, "sha512-0GbBR8MgiVxS5aEoSG1u9O9I2NBHGc5AcLe01uq055AKf9Bxr3J482wY6rGbGYyQc42KSI6roYgA4DH1Aao+1g=="],
+    "emf-converter": ["emf-converter@5.0.4", "", { "peerDependencies": { "@napi-rs/canvas": "^1.0.9" }, "optionalPeers": ["@napi-rs/canvas"], "bin": { "emf-converter": "dist/cli.mjs" } }, "sha512-rVUpTNQU94SPp5oIwy9guKD51vYse1oM0aUl3fCpiAq60FVk9Hrdnbp/6Qk0u3enhkjLHeuaeeY1BPwqNYpi9g=="],
 
     "encodeurl": ["encodeurl@2.0.0", "", {}, "sha512-Q0n9HRi4m6JuGIV1eFlmvJB7ZEVxu93IrMyiMsGC0lrMJMWzRgx6WGquyfQgZVb31vhGgXnfmPNNXmxnOkRBrg=="],
 
@@ -613,7 +613,7 @@
 
     "prosemirror-transform": ["prosemirror-transform@1.12.0", "", { "dependencies": { "prosemirror-model": "^1.21.0" } }, "sha512-GxboyN4AMIsoHNtz5uf2r2Ru551i5hWeCMD6E2Ib4Eogqoub0NflniaBPVQ4MrGE5yZ8JV9tUHg9qcZTTrcN4w=="],
 
-    "prosemirror-view": ["prosemirror-view@1.43.1", "", { "dependencies": { "prosemirror-model": "^1.25.12", "prosemirror-state": "^1.0.0", "prosemirror-transform": "^1.1.0" } }, "sha512-rInvs6bSncGi5ns8FfHdmSlqAg8u+fFwmwME6xx9zxnMgq4evMiiswqvam7LnOPLrMNjhw6ax542LWLIXDH1EA=="],
+    "prosemirror-view": ["prosemirror-view@1.44.0", "", { "dependencies": { "prosemirror-model": "^1.25.12", "prosemirror-state": "^1.0.0", "prosemirror-transform": "^1.1.0" } }, "sha512-Ga7889C0DYI1AI0zzgXBNVElPRLh6B2+K87XLjza90Bm/02XyEGXUr0gnla+Oefv7krvo3VIUDwM+YHKU9xGxg=="],
 
     "proxy-addr": ["proxy-addr@2.0.7", "", { "dependencies": { "forwarded": "0.2.0", "ipaddr.js": "1.9.1" } }, "sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg=="],
 
