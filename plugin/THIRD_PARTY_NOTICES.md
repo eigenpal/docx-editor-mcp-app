@@ -7,7 +7,7 @@ This package bundles the following packages. Their licenses follow. The propriet
 License: MIT
 
 
-## @docx-editor.dev/core@2.42.0
+## @docx-editor.dev/core@2.44.0
 
 License: Apache-2.0
 
@@ -215,7 +215,7 @@ Apache License
    limitations under the License.
 ```
 
-## @docx-editor.dev/i18n@2.42.0
+## @docx-editor.dev/i18n@2.44.0
 
 License: Apache-2.0
 
@@ -423,7 +423,7 @@ Apache License
    limitations under the License.
 ```
 
-## @docx-editor.dev/pro@2.42.0
+## @docx-editor.dev/pro@2.44.0
 
 License: EigenPal Pro License; additional plugin permission in LICENSE-PLUGIN.md
 
@@ -552,7 +552,7 @@ that agreement controls to the extent it grants additional rights or conflicts
 with this license.
 ```
 
-## @docx-editor.dev/react@2.42.0
+## @docx-editor.dev/react@2.44.0
 
 License: Apache-2.0
 
@@ -2443,7 +2443,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## emf-converter@5.0.0
+## emf-converter@5.0.4
 
 License: Apache-2.0
 
@@ -3178,7 +3178,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## prosemirror-view@1.43.1
+## prosemirror-view@1.44.0
 
 License: MIT
 
