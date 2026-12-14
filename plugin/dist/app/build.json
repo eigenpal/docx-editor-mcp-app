@@ -1,12 +1,12 @@
 {
-  "version": "2.44.0",
+  "version": "2.45.0",
   "engine": {
-    "core": "2.44.0",
-    "pro": "2.44.0",
-    "react": "2.44.0"
+    "core": "2.45.0",
+    "pro": "2.45.0",
+    "react": "2.45.0"
   },
   "source": {
-    "commit": "5894e827ce8a0d63dea7aefea046934298bd81e0",
+    "commit": "e0350f508a2b71ba2269d1a0f8cff9de394366cd",
     "dirty": false
   }
 }
