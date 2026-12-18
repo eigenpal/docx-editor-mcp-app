@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.46.0
+
+- Update the editor packages to `2.46.0`.
+
 ## 2.45.1
 
 - Update the editor packages to `2.45.1`.
