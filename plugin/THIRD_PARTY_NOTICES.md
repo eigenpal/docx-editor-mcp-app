@@ -7,7 +7,7 @@ This package bundles the following packages. Their licenses follow. The propriet
 License: MIT
 
 
-## @docx-editor.dev/core@2.46.0
+## @docx-editor.dev/core@2.47.0
 
 License: Apache-2.0
 
@@ -243,7 +243,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @docx-editor.dev/i18n@2.46.0
+## @docx-editor.dev/i18n@2.47.0
 
 License: Apache-2.0
 
@@ -451,7 +451,7 @@ Apache License
    limitations under the License.
 ```
 
-## @docx-editor.dev/pro@2.46.0
+## @docx-editor.dev/pro@2.47.0
 
 License: EigenPal Pro License; additional plugin permission in LICENSE-PLUGIN.md
 
@@ -580,7 +580,7 @@ that agreement controls to the extent it grants additional rights or conflicts
 with this license.
 ```
 
-## @docx-editor.dev/react@2.46.0
+## @docx-editor.dev/react@2.47.0
 
 License: Apache-2.0
 
@@ -1388,7 +1388,7 @@ Apache License
    limitations under the License.
 ```
 
-## @radix-ui/react-arrow@1.1.20
+## @radix-ui/react-arrow@1.1.21
 
 License: MIT
 
@@ -1416,7 +1416,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-collection@1.2.3
+## @radix-ui/react-collection@1.2.4
 
 License: MIT
 
@@ -1528,7 +1528,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-dismissable-layer@1.2.4
+## @radix-ui/react-dismissable-layer@1.2.5
 
 License: MIT
 
@@ -1584,7 +1584,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-focus-scope@1.3.4
+## @radix-ui/react-focus-scope@1.3.5
 
 License: MIT
 
@@ -1612,7 +1612,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-id@1.1.6
+## @radix-ui/react-id@1.1.7
 
 License: MIT
 
@@ -1640,7 +1640,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-popper@1.4.3
+## @radix-ui/react-popper@1.5.1
 
 License: MIT
 
@@ -1668,7 +1668,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-portal@1.2.3
+## @radix-ui/react-portal@1.3.1
 
 License: MIT
 
@@ -1696,7 +1696,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-presence@1.1.13
+## @radix-ui/react-presence@1.1.15
 
 License: MIT
 
@@ -1724,7 +1724,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-primitive@2.2.3
+## @radix-ui/react-primitive@2.2.4
 
 License: MIT
 
@@ -1752,7 +1752,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-select@2.4.4
+## @radix-ui/react-select@2.5.1
 
 License: MIT
 
@@ -1780,7 +1780,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-slot@1.5.3
+## @radix-ui/react-slot@1.5.4
 
 License: MIT
 
@@ -1836,7 +1836,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-use-controllable-state@1.3.3
+## @radix-ui/react-use-controllable-state@1.3.4
 
 License: MIT
 
@@ -1920,7 +1920,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-use-size@1.1.7
+## @radix-ui/react-use-size@1.1.8
 
 License: MIT
 
@@ -1948,7 +1948,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/react-visually-hidden@1.2.16
+## @radix-ui/react-visually-hidden@1.2.17
 
 License: MIT
 
@@ -1976,7 +1976,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @radix-ui/utils@0.0.5
+## @radix-ui/utils@0.0.6
 
 License: MIT
 
@@ -2387,7 +2387,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## emf-converter@5.0.14
+## emf-converter@5.0.19
 
 License: Apache-2.0
 
